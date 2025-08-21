@@ -1,0 +1,46 @@
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #2a2a2a;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #333;
+  color: #fff;
+  font-size: 14px;
+}
+
+.task-form input:focus,
+.task-form textarea:focus {
+  outline: 2px solid #00bcd4;
+}
+
+.task-form button {
+  background: #00bcd4;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #121212;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.task-form button:hover {
+  background: #0097a7;
+}
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
